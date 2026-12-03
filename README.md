@@ -8,6 +8,6 @@
 - [Kaggle_planesnet](https://github.com/Davy-37/Kaggle_planesnet) : détection d'avions dans des images satellite PlanesNet (CNN PyTorch, KNN, Naive Bayes, clustering), meilleur modèle exporté en ONNX et exécuté dans le navigateur.
 - En cours : [ActaDoc](https://github.com/Davy-37/actadoc), extraction d'informations dans des documents immobiliers et juridiques en PDF. Chaîne prévue : OCR, classification, extraction d'entités avec abstention quand l'information est incertaine.
 
-**Outils :** Python · Java 21 · SQL · TypeScript · pytest · GitHub Actions · GitLab CI/CD · Docker · Kubernetes · Spring Boot 3 · PostgreSQL · PyTorch · scikit-learn · pandas
+**Outils :** Python · Java 21 · SQL · TypeScript · pytest · GitHub Actions · GitLab CI/CD · Docker · Kubernetes (projets ENSISA sur le GitLab de l'école) · Spring Boot 3 · PostgreSQL · PyTorch · ONNX · scikit-learn · pandas
 
 [Portfolio](https://e-portfolio.uha.fr/view/view.php?t=11033fe815f6d51bcfd9) · [LinkedIn](https://www.linkedin.com/in/davy-nziengui)
